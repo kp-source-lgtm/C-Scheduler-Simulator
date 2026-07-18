@@ -1,0 +1,9 @@
+COMP30023 2026 - Project 1
+
+Simulates a basic deterministic CPU scheduler.
+
+Input files must be in this format:
+<arrival-time> <pid> <burst1> <burst2> ... <burstk>
+
+Example invocation:
+./schedule -f processes.txt -n 3 -q 2,4,8 -b 20
